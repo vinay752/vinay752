@@ -454,15 +454,8 @@ I enjoy working with:
 
 ---
 
-# 🐍 Contribution Activity
 
-<div align="center">
 
-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg">
-
-</div>
-
----
 
 # 🌐 Connect With Me
 
